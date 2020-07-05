@@ -5,7 +5,7 @@ Welcome to the stock_event_handler wiki!
      * FsmWorker: These workers(no of configured subscriptions) read all incoming events(Blocking Queue) for configured subscribed stocks. 
      * WebSocketWorker: This worker reads all notification events from Queue and sends it to client using sockets.
   ### File reader FWK:
-     * A generic pre-loaded config file reader(factory pattern) fwk 
+     * A generic pre-loaded config file reader(factory pattern) [fwk](https://github.com/suryakantade/stock_event_handler/blob/master/src/main/java/com/surya/crudproject/common/fileutil/util/MappingFileUtil.java) 
   ### Socket Listener Utility:
      * Added a socket listener Utility as part of debugging and validation 
 ##  Data Structure : 
