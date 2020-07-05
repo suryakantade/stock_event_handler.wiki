@@ -20,6 +20,9 @@ Welcome to the stock_event_handler wiki!
      *     check log(**/logs**)
      *     listen to localhost:6666 for socket messages
 
+## Assumption:
+    *      start time of any subscribed trade is considered when the first event for that trade symbol comes 
+
 
  
 
